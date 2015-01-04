@@ -1,10 +1,10 @@
 ## 事关微信分享接口关闭
 
-2014/12/31 微信关闭了未公开的js分享接口，导致大家做的各种分享及回调处理失效。
+2014/12/31 微信关闭了未公开的js分享接口，导致新版本微信6.0.2下，微信的分享及回调处理失效，包括：设置分享标题、描述信息、分享缩略图以及分享网址。
 
 ### 目前最新动态
 
-- [zxlie/WeixinAPI](https://github.com/zxlie/WeixinApi) 提供了升级版本，采用hack方法，实现了安卓上分享功能；ios上还没应对方案
+- [zxlie/WeixinAPI](https://github.com/zxlie/WeixinApi) 提供了升级版本，采用hack方法，实现了安卓上已有的分享功能；ios上还没应对方案
 - 据各种非官方渠道信息透露，近期微信会针对认证的公众号开发js分享调用接口
 
  ![](http://sh.yun.ftn.qq.com/ftn_handler/1af13531855bc51d5592da5918c813d69e85f0da8b230f312ab7d17fe8fdd1e0/?fname=093CA0585347C75B49190B5104DB5456.png&cn=0&cv=30111&size=640*640)
