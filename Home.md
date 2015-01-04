@@ -5,7 +5,7 @@
 ### 目前最新动态
 
 - [zxlie/WeixinAPI](https://github.com/zxlie/WeixinApi) 提供了升级版本，采用hack方法，实现了安卓上已有的分享功能；ios上还没应对方案
-- [zxlie的博文](http://www.baidufe.com/item/6d0ca3449bfdb612f3ac.html)
+- [zxlie的博文:受影响的WeixinApi用户请更新](http://www.baidufe.com/item/6d0ca3449bfdb612f3ac.html)
 - [讨论贴(V2EX):微信 WeixinApi 失效...有什么地方可以反映问题？](http://hk.v2ex.com/t/158996#reply0)
 - [讨论贴(WeixinAPI):zxlie/WeixinAPI#40](/zxlie/WeixinApi/issues/40)
 - 据各种非官方渠道信息透露，近期微信会针公众号开放js分享调用接口
