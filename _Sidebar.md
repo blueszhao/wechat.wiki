@@ -2,5 +2,6 @@
  - [最新动态](/blueszhao/wechat/wiki/#%E7%9B%AE%E5%89%8D%E6%9C%80%E6%96%B0%E5%8A%A8%E6%80%81)
  - [分享缩略图问题](/blueszhao/wechat/wiki#%E8%A7%A3%E5%86%B3%E5%BE%AE%E4%BF%A1%E5%88%86%E4%BA%AB%E7%BC%A9%E7%95%A5%E5%9B%BE%E9%97%AE%E9%A2%98)
  - [分享标题问题](/blueszhao/wechat/wiki#%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3%E5%88%86%E4%BA%AB%E6%96%87%E5%AD%97%E4%BF%A1%E6%81%AF%E7%9A%84%E9%97%AE%E9%A2%98)
-- **其他**
+- **和微信不得不说的事**
  - [微信里网页被封禁?](/blueszhao/wechat/wiki#%E5%BE%AE%E4%BF%A1%E9%87%8C%E7%BD%91%E9%A1%B5%E8%A2%AB%E5%B0%81%E7%A6%81%E6%80%8E%E4%B9%88%E5%8A%9E)
+ - [微信可信域名?白名单？](/blueszhao/wechat/wiki#%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%E5%8F%AF%E4%BF%A1%E7%BD%91%E5%9D%80)
