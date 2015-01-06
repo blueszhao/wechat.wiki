@@ -50,6 +50,7 @@
   - 在新打开的分享页面里，再提示用户进行分享，这个网址分享出去一点问题没有
   - 典型案例：人民网 《一个字展望2015》：[http://t.people.com.cn/wx/oneword/](http://t.people.com.cn/wx/oneword/)
     ![](http://qn.media.epub360.com/materials/origin/98cb6f0fb0805cbeabc7096b10bc802b_origin.png)
+  - 这个帖子也说得很清楚，大家可以参考：[Im_KK的专栏:微信分享接口失效的解决方案](http://blog.csdn.net/im_kk/article/details/42435471)
 
 
 ### 微信分享描述信息的问题，无解！
