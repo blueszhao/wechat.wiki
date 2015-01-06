@@ -44,6 +44,13 @@
 - 用锚点来传参, 这个不会引起页面刷新,以下两种方式都可以
   - document.locaction.hash = '#parm1=a12345&parm2=b12345'
   - repalceState({},'','#parm1=a12345&parm2=b12345')
+- 用打开新页面的方式，觉得这个方式很中规中矩，但也蛮清爽的
+  - 将分享网址动态设置到当前页面的一个A Tag里，如
+     <a id="shareUrl" href="分享链接网址">查看积分</a>
+  - 在新打开的分享页面里，再提示用户进行分享，这个网址分享出去一点问题没有
+  - 典型案例：人民网 《一个字展望2015》：[http://t.people.com.cn/wx/oneword/](http://t.people.com.cn/wx/oneword/)
+    ![](http://qn.media.epub360.com/materials/origin/98cb6f0fb0805cbeabc7096b10bc802b_origin.png)
+
 
 ### 微信分享描述信息的问题，无解！
 
