@@ -2,6 +2,14 @@
 
 [跟帖加入repo](#1)
 
+## **微信接口已公开**
+
+- [微信开放JS-SDK，助力网页开发](https://mp.weixin.qq.com/cgi-bin/announce?action=getannouncement&key=1420741421&version=10&lang=zh_CN)
+- 体验地址（请在微信中体验）：[http://demo.open.weixin.qq.com/jssdk](http://demo.open.weixin.qq.com/jssdk)
+  ![](http://mmbiz.qpic.cn/mmbiz/PiajxSqBRaEIVJ6bW5EhIpDqW1icpDX0Bn96smLdLtfPI4IStyurQKiauxfzt3w2ZF35QSNNCYPqkwf22nsXKjA6Q/0)
+- 开发者如何使用：[微信JS-SDK开发文档](http://mp.weixin.qq.com/wiki/7/aaa137b55fb2e0456bf8dd9148dd613f.html)
+
+
 ## 事关微信分享接口关闭
 
 2014/12/31 微信关闭了未公开的js分享接口，导致新版本微信6.0.2下，微信的分享及回调处理失效，包括：
