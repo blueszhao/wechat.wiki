@@ -14,6 +14,7 @@
 
 ### 目前最新动态
 
+- [官方公开JSSDK](http://mp.weixin.qq.com/wiki/7/aaa137b55fb2e0456bf8dd9148dd613f.html)JSAPI全面公开，但限制使用。自定义分享功能仅微信认证的公众号可以使用，且页面需要使用一个jsapi_ticket对页面进行签名。jsapi_ticket类似于access_token，有效时间30秒。具体见官方wiki文档
 - [zxlie/WeixinAPI](https://github.com/zxlie/WeixinApi) 提供了升级版本，采用hack方法，实现了安卓上已有的分享功能；ios上还没应对方案
 - [zxlie的博文:受影响的WeixinApi用户请更新](http://www.baidufe.com/item/6d0ca3449bfdb612f3ac.html)
 - [讨论贴(V2EX):微信 WeixinApi 失效...有什么地方可以反映问题？](http://hk.v2ex.com/t/158996#reply0)
